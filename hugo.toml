@@ -1,0 +1,11 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = '我的个人博客'
+theme = 'PaperMod'
+
+# 重点是下面这部分，补上作者信息
+[params]
+    author = "zxyoul"
+
+[author]
+    name = "zxyoul"
